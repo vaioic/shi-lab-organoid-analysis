@@ -92,6 +92,11 @@ The data measured from each organoid are:
 * Feret diameter in &mu;m&sup2
 * Eccentricity (0 = perfect circle, 1 = straight line)
 
+<figure>
+  <img src=".github/assets/example_output.jpg" alt="Microscopy image showing four dark, spherical cellular organoids on a white background, with three of them outlined in pink and measured across their diameters with dashed lines." width="350">
+  <figcaption align="center"><i>Example output showing segmentation outlines</i></figcaption>
+</figure>
+
 ## Issues
 
 If you encounter any issues with running the code or have any questions, please create an [Issue](https://github.com/vaioic/shi-lab-organoid-analysis/issues) or send an email to opticalimaging@vai.org. If you are reporting a programmatic bug, please include any error messages to aid with troubleshooting.
